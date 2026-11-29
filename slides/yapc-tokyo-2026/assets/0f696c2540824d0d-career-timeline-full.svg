@@ -1,0 +1,86 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1280 720" width="1280" height="720"
+     font-family="'Hiragino Kaku Gothic ProN','Noto Sans JP','Yu Gothic Medium','Meiryo',sans-serif"
+     font-weight="700">
+  <defs><radialGradient id="glow" cx="50%" cy="0%" r="120%"><stop offset="0" stop-color="#2a251d"/><stop offset="0.62" stop-color="#191714"/></radialGradient></defs>
+  <rect width="1280" height="720" fill="url(#glow)"/>
+  <rect x="188.0" y="16" width="132.9" height="41" rx="3" fill="#2a9d8f"/>
+  <text x="254.5" y="46.3" font-size="28" fill="#fff" text-anchor="middle">USA</text>
+  <rect x="323.9" y="16" width="944.1" height="41" rx="3" fill="#2a9d8f"/>
+  <text x="796.0" y="46.3" font-size="28" fill="#fff" text-anchor="middle">日本</text>
+  <text x="178" y="44.9" font-size="24" fill="#2a9d8f" text-anchor="end">在住国</text>
+  <rect x="188.0" y="68" width="75.5" height="41" rx="3" fill="#9c7458"/>
+  <text x="225.8" y="96.2" font-size="22" fill="#fff" text-anchor="middle">大学生</text>
+  <rect x="266.5" y="68" width="54.4" height="41" rx="3" fill="#9c7458"/>
+  <text x="293.7" y="95.5" font-size="20" fill="#fff" text-anchor="middle">N社</text>
+  <rect x="323.9" y="68" width="75.5" height="41" rx="3" fill="#9c7458"/>
+  <text x="361.7" y="96.9" font-size="24" fill="#fff" text-anchor="middle">L社</text>
+  <rect x="402.5" y="68" width="46.8" height="41" rx="3" fill="#9c7458"/>
+  <text x="425.9" y="93.4" font-size="14" fill="#fff" text-anchor="middle">L&amp;L社</text>
+  <rect x="452.3" y="68" width="75.5" height="41" rx="3" fill="#9c7458"/>
+  <text x="490.1" y="96.9" font-size="24" fill="#fff" text-anchor="middle">自社</text>
+  <rect x="533.9" y="68" width="114.8" height="41" rx="3" fill="#9c7458"/>
+  <text x="591.3" y="97.6" font-size="26" fill="#fff" text-anchor="middle">L社</text>
+  <rect x="654.7" y="68" width="51.4" height="41" rx="3" fill="#9c7458"/>
+  <text x="680.4" y="95.8" font-size="21" fill="#fff" text-anchor="middle">P社</text>
+  <rect x="712.1" y="68" width="114.8" height="41" rx="3" fill="#9c7458"/>
+  <text x="769.5" y="97.6" font-size="26" fill="#fff" text-anchor="middle">H社</text>
+  <rect x="831.5" y="68" width="297.6" height="41" rx="3" fill="#9c7458"/>
+  <text x="980.3" y="97.6" font-size="26" fill="#fff" text-anchor="middle">M社</text>
+  <rect x="1133.6" y="68" width="40.8" height="41" rx="3" fill="#9c7458"/>
+  <text x="1154.0" y="92.7" font-size="12" fill="#fff" text-anchor="middle">夏休み</text>
+  <rect x="1178.9" y="68" width="89.1" height="41" rx="3" fill="#9c7458"/>
+  <text x="1223.4" y="96.9" font-size="24" fill="#fff" text-anchor="middle">M社</text>
+  <text x="178" y="96.9" font-size="24" fill="#9c7458" text-anchor="end">職業</text>
+  <rect x="493.1" y="120" width="253.8" height="41" rx="3" fill="#4a78a8"/>
+  <text x="620.0" y="149.6" font-size="26" fill="#fff" text-anchor="middle">YAPC::Asia</text>
+  <rect x="749.9" y="120" width="135.9" height="41" rx="3" fill="#4a78a8"/>
+  <text x="817.9" y="147.2" font-size="19" fill="#fff" text-anchor="middle">builderscon</text>
+  <text x="178" y="148.9" font-size="24" fill="#4a78a8" text-anchor="end">カンファレンス</text>
+  <rect x="188.0" y="172" width="638.9" height="41" rx="3" fill="#f5821f"/>
+  <text x="507.5" y="201.6" font-size="26" fill="#fff" text-anchor="middle">エンジニア</text>
+  <rect x="831.5" y="172" width="436.5" height="41" rx="3" fill="#f5821f"/>
+  <text x="1049.7" y="197.9" font-size="15.5" fill="#fff" text-anchor="middle">エンジニアのサポート、イベント企画、動画プロデューサー</text>
+  <text x="178" y="200.9" font-size="24" fill="#f5821f" text-anchor="end">ジョブ</text>
+  <rect x="188.0" y="224" width="382.2" height="41" rx="3" fill="#4e9f4a"/>
+  <text x="379.1" y="254.3" font-size="28" fill="#fff" text-anchor="middle">Perl</text>
+  <rect x="573.2" y="224" width="694.8" height="41" rx="3" fill="#4e9f4a"/>
+  <text x="920.6" y="254.3" font-size="28" fill="#fff" text-anchor="middle">Go</text>
+  <text x="178" y="252.9" font-size="24" fill="#4e9f4a" text-anchor="end">言語</text>
+  <rect x="188.0" y="276" width="382.2" height="41" rx="3" fill="#b07aa1"/>
+  <text x="379.1" y="305.6" font-size="26" fill="#fff" text-anchor="middle">CPAN</text>
+  <rect x="709.1" y="276" width="558.9" height="41" rx="3" fill="#b07aa1"/>
+  <text x="988.6" y="305.6" font-size="26" fill="#fff" text-anchor="middle">jwx</text>
+  <rect x="614.0" y="321" width="172.2" height="41" rx="3" fill="#b07aa1"/>
+  <text x="700.1" y="350.6" font-size="26" fill="#fff" text-anchor="middle">peco</text>
+  <rect x="1175.9" y="321" width="92.1" height="41" rx="3" fill="#b07aa1"/>
+  <text x="1221.9" y="346.8" font-size="15" fill="#fff" text-anchor="middle">CAD 関連</text>
+  <rect x="188.0" y="366" width="1080.0" height="41" rx="3" fill="#b07aa1"/>
+  <text x="728.0" y="395.6" font-size="26" fill="#fff" text-anchor="middle">様々なライブラリ・ツール</text>
+  <text x="178" y="349.9" font-size="24" fill="#b07aa1" text-anchor="end">OSS</text>
+  <rect x="188.0" y="418" width="187.3" height="41" rx="3" fill="#e05555"/>
+  <text x="281.7" y="445.9" font-size="21" fill="#fff" text-anchor="middle">ギター・ピアノ</text>
+  <rect x="1011.2" y="418" width="256.8" height="41" rx="3" fill="#e05555"/>
+  <text x="1139.6" y="447.6" font-size="26" fill="#fff" text-anchor="middle">ドラム</text>
+  <rect x="950.8" y="463" width="317.2" height="41" rx="3" fill="#e05555"/>
+  <text x="1109.4" y="492.6" font-size="26" fill="#fff" text-anchor="middle">パン焼き</text>
+  <rect x="1175.9" y="508" width="92.1" height="41" rx="3" fill="#e05555"/>
+  <text x="1221.9" y="534.1" font-size="16" fill="#fff" text-anchor="middle">メンマ製造</text>
+  <rect x="1071.6" y="553" width="196.4" height="41" rx="3" fill="#e05555"/>
+  <text x="1169.8" y="581.5" font-size="23" fill="#fff" text-anchor="middle">3Dプリンター</text>
+  <rect x="614.0" y="598" width="654.0" height="41" rx="3" fill="#e05555"/>
+  <text x="941.0" y="627.6" font-size="26" fill="#fff" text-anchor="middle">子育て</text>
+  <text x="178" y="536.9" font-size="24" fill="#e05555" text-anchor="end">趣味</text>
+  <line x1="188" y1="650" x2="1268" y2="650" stroke="#c5bcaa" stroke-width="2"/>
+  <line x1="188.0" y1="650" x2="188.0" y2="658" stroke="#c5bcaa" stroke-width="2"/>
+  <text x="188.0" y="684" font-size="24" fill="#c5bcaa" text-anchor="middle">1999</text>
+  <line x1="333.0" y1="650" x2="333.0" y2="658" stroke="#c5bcaa" stroke-width="2"/>
+  <text x="333.0" y="684" font-size="24" fill="#c5bcaa" text-anchor="middle">2004年中</text>
+  <line x1="571.7" y1="650" x2="571.7" y2="658" stroke="#c5bcaa" stroke-width="2"/>
+  <text x="571.7" y="684" font-size="24" fill="#c5bcaa" text-anchor="middle">2011</text>
+  <line x1="709.1" y1="650" x2="709.1" y2="658" stroke="#c5bcaa" stroke-width="2"/>
+  <text x="709.1" y="684" font-size="24" fill="#c5bcaa" text-anchor="middle">2015</text>
+  <line x1="828.4" y1="650" x2="828.4" y2="658" stroke="#c5bcaa" stroke-width="2"/>
+  <text x="828.4" y="684" font-size="24" fill="#c5bcaa" text-anchor="middle">2019</text>
+  <line x1="1175.9" y1="650" x2="1175.9" y2="658" stroke="#c5bcaa" stroke-width="2"/>
+  <text x="1175.9" y="684" font-size="24" fill="#c5bcaa" text-anchor="middle">2025</text>
+</svg>

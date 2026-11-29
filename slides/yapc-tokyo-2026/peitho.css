@@ -1,0 +1,758 @@
+/* 暗い背景のキーノートテーマ。色はここだけ触ればよい。
+   peitho preview はスライドを shadow root に載せるので :root には書かない */
+.peitho-slide {
+  --bg: #191714;
+  --bg-glow: #2a251d;
+  --ink: #f3eee4;
+  --body: #c5bcaa;
+  --rule: #7a6e5b;
+  --accent: #e0a45f;
+  --frame: #3b352b;
+
+  width: var(--peitho-canvas-width, 1280px);
+  height: var(--peitho-canvas-height, 720px);
+  box-sizing: border-box;
+  overflow: hidden;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 72px 96px;
+  background: var(--bg);
+  background-image: radial-gradient(
+    120% 90% at 50% 0%,
+    var(--bg-glow) 0%,
+    var(--bg) 62%
+  );
+  color: var(--ink);
+  font-family: "Hiragino Kaku Gothic ProN", "Noto Sans JP", "Yu Gothic Medium",
+    "Meiryo", ui-sans-serif, system-ui, sans-serif;
+}
+
+/* 見出しは中央、本文は左。幅を固定しないと本文の左端がスライドごとにずれる */
+.keynote-inner {
+  width: 960px;
+  max-width: 960px;
+  text-align: center;
+}
+
+.keynote h1 {
+  margin: 0;
+  font-size: 54px;
+  line-height: 1.45;
+  font-weight: 700;
+  letter-spacing: 0.02em;
+  line-break: strict;
+  word-break: auto-phrase;
+}
+
+.keynote-statement h1::after {
+  content: "";
+  display: block;
+  width: 72px;
+  height: 1px;
+  margin: 36px auto 0;
+  background: var(--rule);
+}
+
+/* 見出しだけのスライドは通常の見出しの倍の大きさにする */
+.keynote-cover h1 {
+  font-size: 144px;
+  line-height: 1.4;
+  letter-spacing: 0.04em;
+}
+
+.keynote-body {
+  margin-top: 36px;
+  text-align: left;
+}
+
+/* 写真を2枚並べるスライド。高さをそろえ、全体が画面に収まる大きさにする */
+.keynote-photo[data-slide-key="yapc-asia-2006"] .slot-image {
+  gap: 16px;
+}
+
+.keynote-photo[data-slide-key="yapc-asia-2006"] .slot-image img {
+  width: auto;
+  height: 640px;
+  object-fit: contain;
+}
+
+/* 歴代サイトのスクリーンショットを3×3で敷き詰める。上端のロゴが見えるよう上寄せで切り取る */
+.keynote-photo[data-slide-key="yapc-asia-sites"] .slot-image {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  grid-template-rows: repeat(3, 1fr);
+  gap: 8px;
+  padding: 8px;
+  box-sizing: border-box;
+}
+
+.keynote-photo[data-slide-key="yapc-asia-sites"] .slot-image img {
+  width: 100%;
+  height: 100%;
+  min-width: 0;
+  min-height: 0;
+  object-fit: cover;
+  object-position: top left;
+}
+
+/* 平歯車・はすば歯車・やまば歯車・傘歯車の16:9画像を2×2で並べる。切り取らず全体を収める */
+.keynote-photo[data-slide-key="gear-heroes"] .slot-image {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  grid-template-rows: repeat(2, 1fr);
+  gap: 8px;
+  padding: 8px;
+  box-sizing: border-box;
+}
+
+.keynote-photo[data-slide-key="gear-heroes"] .slot-image img {
+  width: 100%;
+  height: 100%;
+  min-width: 0;
+  min-height: 0;
+  object-fit: contain;
+}
+
+/* 16:9より縦長のスクリーンショット。切り取らず全体を収める */
+.keynote-photo[data-slide-key="builderscon"] .slot-image img {
+  object-fit: contain;
+}
+
+/* 略語を大きく、展開した文を小さく、出典をさらに控えめに。本文も中央に置く */
+[data-slide-key="stfuawsc"] .keynote-inner {
+  width: 1088px;
+  max-width: 1088px;
+}
+
+[data-slide-key="stfuawsc"] h1 {
+  font-size: 128px;
+  letter-spacing: 0.06em;
+  color: var(--accent);
+}
+
+[data-slide-key="stfuawsc"] .keynote-body {
+  text-align: center;
+}
+
+[data-slide-key="stfuawsc"] .slot-body p {
+  font-size: 44px;
+  color: var(--ink);
+}
+
+[data-slide-key="stfuawsc"] .slot-body p:last-child {
+  margin-top: 40px;
+  font-size: 32px;
+  color: var(--body);
+}
+
+/* 再生ボタン。三角を左に置き、文字をボタンの中に収める */
+[data-slide-key="jibun-gatari"] h1 {
+  display: inline-flex;
+  align-items: center;
+  gap: 40px;
+  padding: 36px 88px 36px 72px;
+  border-radius: 999px;
+  background: var(--accent);
+  color: var(--bg);
+  font-size: 96px;
+  letter-spacing: 0.08em;
+}
+
+[data-slide-key="jibun-gatari"] h1::before {
+  content: "";
+  flex: none;
+  width: 0;
+  height: 0;
+  border-style: solid;
+  border-width: 48px 0 48px 80px;
+  border-color: transparent transparent transparent var(--bg);
+}
+
+/* 16:9より縦長のスクリーンショット。切り取らず全体を収める */
+.keynote-photo[data-slide-key="mercari-gears"] .slot-image img {
+  object-fit: contain;
+}
+
+/* 正方形のイラスト。切り取らず全体を収める */
+.keynote-photo[data-slide-key="hold-question"] .slot-image img {
+  object-fit: contain;
+}
+
+/* 16:9よりわずかに縦長のスクリーンショット。切り取らず全体を収める */
+.keynote-photo[data-slide-key="3dp-jungle"] .slot-image img {
+  object-fit: contain;
+}
+
+/* 3:2の写真。切り取らず全体を収める */
+.keynote-photo[data-slide-key="yapcasia-staff"] .slot-image img {
+  object-fit: contain;
+}
+
+/* 縦長のスクリーンショット。切り取らず全体を収める */
+.keynote-photo[data-slide-key="nikkiengine"] .slot-image img {
+  object-fit: contain;
+}
+
+/* タイトルスライドは枠を広げて題名を1行に収め、本文も中央に置く */
+[data-slide-key="talk-title"] .keynote-inner {
+  width: 1088px;
+  max-width: 1088px;
+}
+
+[data-slide-key="talk-title"] .keynote-body {
+  text-align: center;
+}
+
+/* 終盤に再掲するタイトル。見出しだけだが、文字の大きさは冒頭のタイトルと同じにする */
+[data-slide-key="talk-title-closing"] .keynote-inner {
+  width: 1088px;
+  max-width: 1088px;
+}
+
+[data-slide-key="talk-title-closing"] h1 {
+  font-size: 54px;
+  line-height: 1.45;
+  letter-spacing: 0.02em;
+}
+
+/* 12文字の題名を1行に収める。画面幅1280pxから左右の余白を引いた1088pxに収まる大きさにする */
+[data-slide-key="learn-how-society-works"] .keynote-inner {
+  width: 1088px;
+  max-width: 1088px;
+}
+
+[data-slide-key="learn-how-society-works"] h1 {
+  font-size: 84px;
+  white-space: nowrap;
+}
+
+/* 画像スライド。見出しを小さくして残りを画像に渡す */
+.keynote-visual .keynote-inner {
+  max-width: none;
+  width: 100%;
+  height: 100%;
+  display: flex;
+  flex-direction: column;
+}
+
+.keynote-visual h1 {
+  flex: 0 0 auto;
+  font-size: 40px;
+  line-height: 1.35;
+}
+
+.keynote-figure {
+  flex: 1 1 auto;
+  min-height: 0;
+  margin-top: 28px;
+}
+
+.slot-image {
+  display: flex;
+  width: 100%;
+  height: 100%;
+  align-items: center;
+  justify-content: center;
+}
+
+.slot-image img {
+  max-width: 100%;
+  max-height: 100%;
+  object-fit: contain;
+  border: 1px solid var(--frame);
+}
+
+/* 写真だけのスライド。余白なしで画面いっぱいに敷く（比率が合わない分は切り取る） */
+.keynote-photo {
+  padding: 0;
+}
+
+.keynote-photo .slot-image img {
+  width: 100%;
+  height: 100%;
+  max-width: none;
+  max-height: none;
+  object-fit: cover;
+  border: 0;
+}
+
+/* 32px = 24pt。peitho lint がこれ未満を警告する */
+.slot-body {
+  font-size: 32px;
+  line-height: 1.8;
+  color: var(--body);
+  line-break: strict;
+  word-break: auto-phrase;
+}
+
+.slot-body p {
+  margin: 0 0 20px;
+}
+
+.slot-body p:last-child {
+  margin-bottom: 0;
+}
+
+.slot-body ul {
+  margin: 0;
+  padding: 0;
+  list-style: none;
+  display: block;
+}
+
+.slot-body li {
+  margin: 0 0 14px;
+  padding-left: 28px;
+  position: relative;
+}
+
+.slot-body li:last-child {
+  margin-bottom: 0;
+}
+
+/* 入れ子のリストは親の下に段下げで並べる */
+.slot-body li ul {
+  display: block;
+  margin-top: 8px;
+  padding-left: 12px;
+}
+
+.slot-body li::before {
+  content: "";
+  position: absolute;
+  left: 4px;
+  top: 0.82em;
+  width: 10px;
+  height: 1px;
+  background: var(--rule);
+}
+
+/* プロフィール（写真が左、見出しと本文が右）。
+   自己紹介は行数が多いので余白を詰める。文字サイズは lint の下限 32px のまま */
+.keynote-profile {
+  padding: 56px 64px;
+  gap: 48px;
+  align-items: stretch;
+  justify-content: flex-start;
+  text-align: left;
+}
+
+.keynote-portrait {
+  flex: 0 0 300px;
+  margin: 0;
+  display: flex;
+  align-items: center;
+}
+
+.keynote-portrait .slot-image {
+  height: auto;
+}
+
+.keynote-portrait img {
+  width: 100%;
+  height: auto;
+  max-height: 100%;
+  object-fit: cover;
+  border: 1px solid var(--frame);
+  border-radius: 24px;
+}
+
+/* 見出しは常に同じ高さに置く。本文の行数で上下に動かさない */
+.keynote-profile-text {
+  flex: 1 1 auto;
+  min-width: 0;
+  display: flex;
+  flex-direction: column;
+  justify-content: flex-start;
+  padding-top: 48px;
+}
+
+.keynote-profile h1 {
+  font-size: 48px;
+}
+
+.keynote-profile h1::after {
+  content: "";
+  display: block;
+  width: 72px;
+  height: 1px;
+  margin: 20px 0 0;
+  background: var(--rule);
+}
+
+.keynote-profile .keynote-body {
+  margin-top: 20px;
+}
+
+.keynote-profile .slot-body {
+  line-height: 1.45;
+}
+
+.keynote-profile .slot-body ul {
+  display: block;
+}
+
+.keynote-profile .slot-body li {
+  margin-bottom: 6px;
+}
+
+/* 4:3の写真。切り取らず全体を収める */
+.keynote-photo[data-slide-key="fujiko-books"] .slot-image img {
+  object-fit: contain;
+}
+
+/* 16:9よりわずかに横長のスクリーンショット。切り取らず全体を収める */
+.keynote-photo[data-slide-key="builderscon-videos"] .slot-image img {
+  object-fit: contain;
+}
+
+/* 2行の見出し。本文の行も見出しと同じ大きさ・色で中央に置く */
+[data-slide-key="hundred-careers"] .keynote-inner {
+  width: 1088px;
+  max-width: 1088px;
+}
+
+[data-slide-key="hundred-careers"] h1 {
+  font-size: 96px;
+}
+
+[data-slide-key="hundred-careers"] h1::after {
+  display: none;
+}
+
+[data-slide-key="hundred-careers"] .keynote-body {
+  margin-top: 0;
+  text-align: center;
+}
+
+[data-slide-key="hundred-careers"] .slot-body p {
+  font-size: 96px;
+  line-height: 1.45;
+  font-weight: 700;
+  letter-spacing: 0.02em;
+  color: var(--ink);
+}
+
+/* 英語の長い見出し。枠を広げて1行に収める */
+[data-slide-key="hydration-break"] .keynote-inner {
+  width: 1088px;
+  max-width: 1088px;
+}
+
+[data-slide-key="hydration-break"] h1 {
+  font-size: 104px;
+  letter-spacing: 0.02em;
+  white-space: nowrap;
+}
+
+/* CC BY-SA 3.0 の写真。ライセンスの条件として作者名・ライセンス・出典を画面に出す */
+.keynote-photo[data-slide-key="netapp-sunnyvale"] {
+  position: relative;
+}
+
+.keynote-photo[data-slide-key="netapp-sunnyvale"]::after {
+  content: "Photo: office / Panoramio, CC BY-SA 3.0, via Wikimedia Commons";
+  position: absolute;
+  right: 0;
+  bottom: 0;
+  padding: 8px 20px;
+  font-size: 32px;
+  line-height: 1.4;
+  color: var(--ink);
+  background: rgba(25, 23, 20, 0.8);
+}
+
+/* 手話アニメーションの下に出す断り書き */
+.keynote-photo[data-slide-key="sign-song"] {
+  position: relative;
+}
+
+.keynote-photo[data-slide-key="sign-song"]::after {
+  content: "※手話内容は多分間違ってます";
+  position: absolute;
+  left: 0;
+  right: 0;
+  bottom: 0;
+  padding: 12px 20px;
+  text-align: center;
+  font-size: 40px;
+  line-height: 1.4;
+  color: var(--ink);
+  background: rgba(25, 23, 20, 0.8);
+}
+
+/* 縦長の書影。切り取らず全体を収める */
+.keynote-photo[data-slide-key="kodansha-9784062933650"] .slot-image img {
+  object-fit: contain;
+}
+
+/* 10文字の見出し。144pxだと2行になるので、1行に収まる大きさにする */
+[data-slide-key="life-is-connected"] h1 {
+  font-size: 88px;
+  white-space: nowrap;
+}
+
+/* CC BY-SA 4.0 の図。切り取らず全体を収め、作者名・ライセンス・出典を画面に出す */
+.keynote-photo[data-slide-key="survivorship-bias"] {
+  position: relative;
+}
+
+.keynote-photo[data-slide-key="survivorship-bias"] .slot-image img {
+  object-fit: contain;
+}
+
+.keynote-photo[data-slide-key="survivorship-bias"]::after {
+  content: "Martin Grandjean, McGeddon, US Air Force / CC BY-SA 4.0";
+  position: absolute;
+  right: 0;
+  bottom: 0;
+  padding: 8px 20px;
+  font-size: 32px;
+  line-height: 1.4;
+  color: var(--ink);
+  background: rgba(25, 23, 20, 0.8);
+}
+
+/* 2枚目の縦長の写真を、1枚目の画像の上に右寄せで重ねる */
+.keynote-photo[data-slide-key="mercari-gears-popup"] .slot-image {
+  position: relative;
+}
+
+.keynote-photo[data-slide-key="mercari-gears-popup"] .slot-image img:nth-of-type(2) {
+  position: absolute;
+  right: 24px;
+  bottom: 24px;
+  width: auto;
+  height: 320px;
+  object-fit: contain;
+  border: 4px solid var(--ink);
+}
+
+/* 3:2の画像。16:9に切り取らず全体を収める */
+.keynote-photo[data-slide-key="communication"] .slot-image img {
+  object-fit: contain;
+}
+
+/* 2:1の画像。16:9に切り取らず全体を収める */
+.keynote-photo[data-slide-key="manga-to-job"] .slot-image img {
+  object-fit: contain;
+}
+
+/* 出典を画像の下に出す。画像が出典欄に被らないよう下に余白を取る */
+.keynote-photo[data-slide-key="nikkiengine"] {
+  position: relative;
+}
+
+.keynote-photo[data-slide-key="nikkiengine"] .slot-image {
+  box-sizing: border-box;
+  padding-bottom: 64px;
+}
+
+.keynote-photo[data-slide-key="nikkiengine"]::after {
+  content: "出典: websitemap.sakura.ne.jp/monograph/monograph09.html";
+  position: absolute;
+  left: 0;
+  right: 0;
+  bottom: 0;
+  padding: 8px 20px;
+  text-align: center;
+  font-size: 32px;
+  line-height: 1.4;
+  color: var(--body);
+}
+
+/* スクリーンショットを2枚横に並べる。高さをそろえ、出典欄を除いた領域に収める */
+.keynote-photo[data-slide-key="nikkiengine"] .slot-image {
+  gap: 16px;
+}
+
+.keynote-photo[data-slide-key="nikkiengine"] .slot-image img {
+  width: auto;
+  height: 640px;
+  object-fit: contain;
+}
+
+/* ほぼ正方形のスクリーンショット。切り取らず全体を収める */
+.keynote-photo[data-slide-key="screenshot-20261121-160212"] .slot-image img {
+  object-fit: contain;
+}
+
+/* 出典を画像の下に出す。画像が出典欄に被らないよう下に余白を取る */
+.keynote-photo[data-slide-key="screenshot-20261121-160212"] {
+  position: relative;
+}
+
+.keynote-photo[data-slide-key="screenshot-20261121-160212"] .slot-image {
+  box-sizing: border-box;
+  padding-bottom: 64px;
+}
+
+.keynote-photo[data-slide-key="screenshot-20261121-160212"]::after {
+  content: "出典: wafu.ne.jp/~yaz/jp/risu.html";
+  position: absolute;
+  left: 0;
+  right: 0;
+  bottom: 0;
+  padding: 8px 20px;
+  text-align: center;
+  font-size: 32px;
+  line-height: 1.4;
+  color: var(--body);
+}
+
+/* ほぼ正方形のスクリーンショット。切り取らず全体を収める */
+.keynote-photo[data-slide-key="screenshot-20261123-082701"] .slot-image img {
+  object-fit: contain;
+}
+
+/* 16:9よりわずかに縦長のスクリーンショット。切り取らず全体を収める */
+.keynote-photo[data-slide-key="smarthr-techblog-interview"] .slot-image img {
+  object-fit: contain;
+}
+
+/* 16:9よりわずかに縦長のスクリーンショット。切り取らず全体を収める */
+.keynote-photo[data-slide-key="screenshot-20261126-091119"] .slot-image img {
+  object-fit: contain;
+}
+
+/* 左右の画像の上に名前を重ねる。左がFusion、右がdecad */
+.keynote-photo[data-slide-key="screenshot-20261126-091119"] {
+  position: relative;
+}
+
+.keynote-photo[data-slide-key="screenshot-20261126-091119"]::before,
+.keynote-photo[data-slide-key="screenshot-20261126-091119"]::after {
+  position: absolute;
+  top: 20px;
+  width: 260px;
+  padding: 4px 0;
+  text-align: center;
+  font-size: 48px;
+  font-weight: 700;
+  line-height: 1.3;
+  color: #fff;
+  background: rgba(0, 0, 0, 0.72);
+  border-radius: 12px;
+}
+
+.keynote-photo[data-slide-key="screenshot-20261126-091119"]::before {
+  content: "Fusion";
+  left: 212px;
+}
+
+.keynote-photo[data-slide-key="screenshot-20261126-091119"]::after {
+  content: "decad";
+  left: 788px;
+}
+
+/* 16:9よりやや縦長の画面録画。切り取らず全体を収める */
+.keynote-photo[data-slide-key="screen-capture-5x"] .slot-image img {
+  object-fit: contain;
+}
+
+/* 映画やテレビのエンドクレジット風。左に役割を控えめに、右に名前を大きく並べる */
+[data-slide-key="credits"] .keynote-inner {
+  width: 1088px;
+  max-width: 1088px;
+}
+
+[data-slide-key="credits"] h1 {
+  font-size: 40px;
+  letter-spacing: 0.4em;
+  text-transform: uppercase;
+  color: var(--accent);
+}
+
+[data-slide-key="credits"] h1::after {
+  display: none;
+}
+
+[data-slide-key="credits"] table {
+  width: 100%;
+  margin-top: 24px;
+  border-collapse: collapse;
+}
+
+[data-slide-key="credits"] thead {
+  display: none;
+}
+
+[data-slide-key="credits"] td {
+  padding: 14px 0;
+  border: 0;
+  line-height: 1.2;
+}
+
+[data-slide-key="credits"] td:first-child {
+  width: 56%;
+  padding-right: 40px;
+  text-align: right;
+  white-space: nowrap;
+  font-size: 32px;
+  letter-spacing: 0.06em;
+  text-transform: uppercase;
+  color: var(--body);
+}
+
+[data-slide-key="credits"] td:last-child {
+  text-align: left;
+  font-size: 48px;
+  font-weight: 700;
+  color: var(--ink);
+}
+
+/* 縦長のポスターと画像。切り取らず全体を収める */
+.keynote-photo[data-slide-key="you-too-can-do-it"] .slot-image img,
+.keynote-photo[data-slide-key="edajima-heihachi"] .slot-image img {
+  object-fit: contain;
+}
+
+/* プロンプトの画像を上、生成結果を下に縦に並べる。どちらも切り取らず全体を収める */
+.keynote-photo[data-slide-key="bevel-gear-prompt"] .slot-image {
+  flex-direction: column;
+  gap: 24px;
+}
+
+.keynote-photo[data-slide-key="bevel-gear-prompt"] .slot-image img {
+  width: auto;
+  object-fit: contain;
+}
+
+.keynote-photo[data-slide-key="bevel-gear-prompt"] .slot-image img:first-child {
+  height: 90px;
+}
+
+.keynote-photo[data-slide-key="bevel-gear-prompt"] .slot-image img:last-child {
+  height: 540px;
+}
+
+/* 3:1の横長のGIF。16:9に切り取らず全体を収める */
+.keynote-photo[data-slide-key="planetary-gearbox"] .slot-image img {
+  object-fit: contain;
+}
+
+/* ほぼ4:3のスクリーンショット。切り取らず全体を収める */
+.keynote-photo[data-slide-key="screenshot-20261122-205447"] .slot-image img {
+  object-fit: contain;
+}
+
+/* 動画のスクリーンショットの題名「おまえらのBBQは間違ってる」を、右から矢印で指す */
+.keynote-photo[data-slide-key="screenshot-20261122-205447"] {
+  position: relative;
+}
+
+.keynote-photo[data-slide-key="screenshot-20261122-205447"]::after {
+  content: "← 真面目な技術";
+  position: absolute;
+  left: 800px;
+  top: 230px;
+  padding: 4px 20px;
+  font-size: 48px;
+  font-weight: 700;
+  line-height: 1.3;
+  color: #c0392b;
+  background: #fff;
+  border: 6px solid #c0392b;
+  border-radius: 12px;
+}
