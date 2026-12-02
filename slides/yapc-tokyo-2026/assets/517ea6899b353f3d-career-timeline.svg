@@ -1,0 +1,47 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="100 120 1160 540" width="1160" height="540"
+     font-family="'Hiragino Kaku Gothic ProN','Noto Sans JP','Yu Gothic Medium','Meiryo',sans-serif"
+     font-weight="700">
+
+  <!-- row labels -->
+  <g font-size="48" text-anchor="end">
+    <text x="280" y="214" fill="#2a9d8f">在住国</text>
+    <text x="280" y="354" fill="#b0836a">勤務先</text>
+    <text x="280" y="494" fill="#5b88b8">職業</text>
+  </g>
+
+  <!-- 在住国 -->
+  <polygon points="320,150 1196,150 1232,200 1196,250 320,250" fill="#2a9d8f"/>
+  <text x="776" y="213" font-size="38" fill="#fff" text-anchor="middle">日本</text>
+
+  <!-- 勤務先 -->
+  <polygon points="320,290 1196,290 1232,340 1196,390 320,390" fill="#9c7458"/>
+  <text x="776" y="353" font-size="38" fill="#fff" text-anchor="middle">株式会社〇〇</text>
+
+  <!-- 職業: 2005-2012 / 2012-2017 / 2017-2022 / 2022-2027 -->
+  <g fill="#4a78a8">
+    <polygon points="320,430 586,430 622,480 586,530 320,530"/>
+    <polygon points="606,430 791,430 827,480 791,530 606,530 642,480"/>
+    <polygon points="811,430 996,430 1032,480 996,530 811,530 847,480"/>
+    <polygon points="1016,430 1196,430 1232,480 1196,530 1016,530 1052,480"/>
+  </g>
+  <g font-size="38" fill="#fff" text-anchor="middle">
+    <text x="463" y="493">エンジニア</text>
+    <text x="709" y="493">PM</text>
+    <text x="914" y="493">VP</text>
+    <text x="1124" y="493">CTO</text>
+  </g>
+
+  <!-- year axis -->
+  <g stroke="#c5bcaa" stroke-width="3">
+    <line x1="320" y1="560" x2="320" y2="582"/>
+    <line x1="606" y1="560" x2="606" y2="582"/>
+    <line x1="811" y1="560" x2="811" y2="582"/>
+    <line x1="1016" y1="560" x2="1016" y2="582"/>
+  </g>
+  <g font-size="34" fill="#c5bcaa" text-anchor="middle">
+    <text x="320" y="626">2005</text>
+    <text x="606" y="626">2012</text>
+    <text x="811" y="626">2017</text>
+    <text x="1016" y="626">2022</text>
+  </g>
+</svg>
